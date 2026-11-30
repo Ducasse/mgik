@@ -80,10 +80,17 @@ MkEditorCommand class >> on: anEditor [
 ]
 
 { #category : 'shortcut' }
-MkEditorCommand class >> shortcut [
-	"Answer my key sequence: Meta+1 followed by my shortcut key."
+MkEditorCommand class >> prefix [
+	"Answer the first key of every Mgik sequence."
 
-	^ $1 meta , self shortcutKey
+	^ $1 meta
+]
+
+{ #category : 'shortcut' }
+MkEditorCommand class >> shortcut [
+	"Answer my key sequence: the prefix followed by my shortcut key."
+
+	^ self prefix , self shortcutKey
 ]
 
 { #category : 'shortcut' }

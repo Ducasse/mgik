@@ -74,7 +74,7 @@ MkBrowseNameCommandTest >> testTargetOfSelectedSymbolLiteral [
 { #category : 'tests' }
 MkBrowseNameCommandTest >> testTargetOfSelectedTraitName [
 
-	self assert: (self commandOn: 'TSortable' selecting: 'TSortable') target equals: TSortable
+	self assert: (self commandOn: 'TComparable' selecting: 'TComparable') target equals: TComparable
 ]
 
 { #category : 'tests' }
