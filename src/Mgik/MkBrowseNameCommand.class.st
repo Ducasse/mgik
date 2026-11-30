@@ -1,5 +1,5 @@
 "
-I browse the name under the caret or in the selection without evaluating anything, on Meta+1, Meta+B.
+I browse the name under the caret or in the selection without evaluating anything, on Meta+1, B.
 
 `target` answers what I browse: a class or trait of the editor's environment named by the selection or by the variable under the caret, otherwise the selector found there (`RubSmalltalkEditor>>selectedSelector`) when it has implementors, otherwise nil. `execute` opens a browser on the class, the implementors of the selector, or flashes the text area.
 
@@ -54,7 +54,7 @@ MkBrowseNameCommand class >> instanceOnSelector [
 { #category : 'shortcut' }
 MkBrowseNameCommand class >> shortcutKey [
 
-	^ $b meta
+	^ $b asKeyCombination
 ]
 
 { #category : 'private' }

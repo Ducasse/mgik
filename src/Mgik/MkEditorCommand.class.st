@@ -1,7 +1,7 @@
 "
 I am an action bound to a Meta+1 key sequence in every code editor (system browser, playground, debugger, inspector). I act on the `RubSmalltalkEditor` (or Calypso `ClyTextEditor`) where the keys were pressed.
 
-Each subclass defines one command: its second key (`shortcutKey`, e.g. `$b meta`), its `description`, and `execute`. `MkShortcuts` binds every concrete subclass to `$1 meta , shortcutKey`.
+Each subclass defines one command: its second key (`shortcutKey`, e.g. `$a meta`, or `$b asKeyCombination` for a key typed without Meta), its `description`, and `execute`. `MkShortcuts` binds every concrete subclass to `$1 meta , shortcutKey`.
 
 ## Examples
 
